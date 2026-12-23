@@ -1,0 +1,378 @@
+/* Basic styling for navbar */
+.navbar {
+    background-color: #fff;
+    color: #333;
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    flex-direction: row;
+    gap: 100px;
+}
+
+.navbar-brand a {
+    color: #333;
+    font-size: 24px;
+    text-decoration: none;
+
+}
+
+/* Search bar */
+.search-bar {
+    display: flex;
+    width: 30%;
+    height: 50px;
+    top: 9px;
+}
+
+.search-bar input {
+    padding: 10px;
+    margin-right: 10px;
+    border-radius: 4px;
+    width: 100%;
+    background-color: #6c757d3b;
+}
+
+/* Navbar actions (sign-in, cart) */
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    margin: -10px;
+    margin-right: -30px;
+}
+
+.navbar-btns {
+    display: none;
+    align-items: center;
+    background-color: #6f42c1;
+    width: 90%;
+    justify-content: center;
+    margin-left: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+}
+
+.nav-div {
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    height: 35px;
+    border-radius: 20px;
+    background-color: #6f42c1;
+    padding-bottom: 2px;
+}
+
+.nav-link {
+    text-decoration: none;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.nav-div:hover {
+    background-color: #4c2c86;
+}
+
+.nav-link svg {
+    margin-right: 5px;
+}
+
+.login-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 20px;
+    height: 50px;
+}
+
+.login-div svg {
+    width: 100%;
+    height: 30px;
+    /* color: #4c2c86; */
+    border-radius: 100%;
+}
+
+.cart-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cart-icon {
+    position: relative;
+    font-size: 10px;
+    color: #33333369;
+    padding: 10px;
+    background: #ffe6e6;
+    border-radius: 100%;
+    display: inline-block;
+}
+
+/* Badge styling */
+.cart-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: red;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 100%;
+    padding: 2px 6px;
+    border: 2px solid white;
+    /* Optional: border for separation */
+}
+
+/* Hamburger menu for mobile */
+.hamburger-menu {
+    display: none;
+    cursor: pointer;
+}
+
+/* Drawer for mobile */
+.drawer {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    width: 250px;
+    height: 100%;
+    background-color: #fff;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    transition: left 0.3s ease;
+}
+
+.drawer.open {
+    left: 0;
+}
+
+.drawer-content {
+    padding: 20px;
+    overflow: auto;
+}
+
+.drawer-item {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+.drawer-item:hover {
+    background-color: #f1f1f1;
+}
+
+.category-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+.close-btn {
+    position: relative;
+    background-color: #6e42c13b;
+    border-radius: 100%;
+    border: none;
+    font-size: 20px;
+    color: #333;
+    width: 40px;
+    height: 40px;
+}
+
+.search-results {
+    position: absolute;
+    max-width: 70%;
+    transform: translate(200%, -2%);
+    box-shadow: 0 2px 5px rgba(36, 34, 34, 0.589);
+    background-color: #e6e4e4;
+    z-index: 10000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.search-results img {
+    width: 50px;
+    height: 50px;
+}
+
+.search-results a {
+    text-decoration: none;
+    color: #000;
+}
+
+.search-results a:hover {
+    background-color: #4b2c862f;
+}
+
+.nav-link {
+    background: none;
+    border: none;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    color: inherit;
+    /* Ensures the text color is inherited from parent */
+    font-size: 16px;
+    /* Adjust font size as needed */
+}
+
+.nav-link:hover {
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.nav-link svg {
+    margin-right: 8px;
+    /* Adds spacing between the icon and the text */
+    font-size: 18px;
+    /* Adjust the size of the icon */
+}
+
+/* Style for the profile dropdown */
+.profile-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.profile-dropdown svg {
+    color: #00000063;
+}
+
+.profile-dropdown .dropdown-content {
+    display: none;
+    /* Initially hide the dropdown */
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.profile-dropdown:hover .dropdown-content {
+    display: block;
+    /* Show the dropdown when hovering over the parent element */
+}
+
+.dropdown-content a,
+.dropdown-content button {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover,
+.dropdown-content button:hover {
+    background-color: #ddd;
+    /* Change background on hover */
+}
+
+
+/* Mobile-specific styles */
+@media screen and (max-width: 768px) {
+    .navbar-container {
+        display: none;
+        /* Hide the entire navbar container in mobile view */
+    }
+
+    .hamburger-menu {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 5px;
+    }
+
+    .categories-section {
+        display: none;
+        /* Hide categories section in mobile view */
+    }
+
+    .search-results {
+        display: block;
+        /* Hide search results in mobile view */
+    }
+
+    .navbar-brand {
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        height: 100px;
+        justify-content: space-between;
+        padding: 5px;
+    }
+
+    .search-bar {
+        width: 100%;
+
+    }
+
+    .search-results {
+        transform: translate(0px, 0%);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: flex;
+        max-width: 80%;
+        overflow-y: auto;
+    }
+
+    .search-results a {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+
+    }
+
+    .navbar-btns {
+        display: flex;
+    }
+
+    .cart-icon{
+        width: 40px;
+        height: 40px;
+        justify-content: center;
+        align-items: center;
+        justify-items: center;
+    }
+
+    .cart-icon svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .cart-badge{
+        border-radius: 100%;
+        width: 20px;
+        height: 20px;
+        justify-content: center;
+        align-items: center;
+        padding-top: -2px;
+        text-align: center;
+    }
+
+    .drawer-content .drawer-item{
+        overflow-y: auto;
+    }
+
+    .drawer-content{
+        height: 650px;
+    }
+}

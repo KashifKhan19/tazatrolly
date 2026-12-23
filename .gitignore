@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+.env
+.env.local
+uploads/
+.expo/
+.gradle/
+*.keystore
+*.log
+.DS_Store
+/shots/

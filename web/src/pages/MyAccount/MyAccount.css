@@ -1,0 +1,108 @@
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+  }
+  
+  .account-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  /* Header styles */
+  .account-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .account-header h1 {
+    font-size: 24px;
+    margin: 0;
+  }
+  
+  .account-nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+  }
+  
+  .account-nav a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Content styles */
+  .account-content {
+    display: flex;
+    margin-top: 20px;
+  }
+  
+  .account-sidebar {
+    width: 200px;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .account-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .account-sidebar li {
+    margin-bottom: 10px;
+  }
+  
+  .account-sidebar a {
+    text-decoration: none;
+    color: #333;
+  }
+  
+  .account-sidebar a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Main content styles */
+  .account-main {
+    flex-grow: 1;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-left: 20px;
+  }
+  
+  .profile-section, .orders-section, .reviews-section, .wishlist-section, .cart-section {
+    margin-bottom: 20px;
+  }
+  
+  .profile-section h2, .orders-section h2, .reviews-section h2, .wishlist-section h2, .cart-section h2 {
+    margin-top: 0;
+  }
+  
+  .profile-section form, .orders-section table {
+    width: 100%;
+  }
+  
+  .wishlist-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .wishlist-item p {
+    margin: 0;
+  }
+
+  .wishlist-item img {
+    width: 100px;
+    height: 100px;
+    border-radius: 15px;
+  }
+  

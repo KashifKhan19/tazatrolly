@@ -1,0 +1,14 @@
+.top-categories {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+  }
+  .top-categories .nav-link {
+    padding: 10px;
+  }
+  .category-icon {
+    width: 30px;
+    height: 30px;
+    margin-right: 5px;
+  }
+  
